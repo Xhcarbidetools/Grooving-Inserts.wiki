@@ -30,7 +30,7 @@
 
 
 
-<p>For expanding the life of the carbide materials, WNMGWNMG, sometimes it uses the coating of the other materials. For the coating of these materials, we are now using the following coatings:<br>• TiN,<br>• TiC,<br>• Ti(C)N,<br>• TiAlN.</p>
+<p>For expanding the life of the carbide materials, WNMG, sometimes it uses the coating of the other materials. For the coating of these materials, we are now using the following coatings:<br>• TiN,<br>• TiC,<br>• Ti(C)N,<br>• TiAlN.</p>
 
 
 
